@@ -1,0 +1,278 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins',sans-serif;
+}
+
+/* man co */
+:root{
+    --main-color: #239b7e;
+}
+/* nav start */
+nav{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    font-weight: bold;
+}
+.logo{
+    margin-left: 5rem;
+}
+.burger{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    margin-right: 5rem;
+}
+.burger span{
+    border: 2px solid var(--main-color);
+    height: 1px;
+    width: 40px;
+    margin: 2px;
+}
+/* nav end */
+
+/* header start */
+header{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    height: 70vh;
+    margin-top: 2rem;
+}
+
+.main-headings{
+    font-size: 4rem;
+    transform: translateY(-40px);
+    color: #00000097;
+    line-height: 5rem;
+}
+
+.main-headings span{
+    color: #000;
+}
+
+.primary-heading{
+    max-width: 500px;
+    line-height: 25px;
+    margin-bottom: 1rem;
+    color: #716d6d;
+}
+
+.btn-fill{
+    color: #fff;
+    background: var(--main-color);
+    padding: 12px 20px;
+    border: none;
+    margin-right: 10px;
+    cursor: pointer;
+    transition: 0.5s ease-out;
+}
+.btn-fill:hover{
+    background: #fff;
+    color: var(--main-color);
+    border: 2px solid var(--main-color);
+}
+
+.btn-outline.active{
+    background: #fff;
+    color: var(--main-color);
+    border: 2px solid var(--main-color);
+    padding: 12px 20px;
+    cursor: pointer;
+    transition: 0.5s ease-out;
+}
+
+.btn-outline.active:hover{
+    background: var(--main-color);
+    color: #fff;
+}
+
+.img-container{
+    border-radius: 100%;
+    box-shadow: 4px 7px 5px 2px #bcbaba;
+}
+
+.header-img{
+    border-radius: 100%;
+    background: url(https://www.burgerbaeclothing.com/cdn/shop/files/hoodies_women_8.jpg?v=1764596857);
+    background-size: cover;
+    width: 400px;
+    height: 400px;
+}
+/* header end */
+
+/* section-one start */
+.section-one{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 7rem;
+}
+
+.section-one-img{
+    background: url(https://comfrt.com/fast-image/comfrt/files/Untitleddesign_13_9c25f0c2-e7a2-4883-aa33-2ceed0d8e653.jpg?v=1713040544);
+    background-position: top;
+    background-size: cover;
+}
+/* section-one end */
+
+/* products section start */
+.products{
+    margin-top: 7rem;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.products-heading{
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+.product-categories{
+    margin-bottom: 2rem;
+}
+
+.products .product-items-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    max-width: 60rem;
+}
+.products .product-items-container .item{
+    margin: 20px;
+}
+
+.products .product-items-container .item-layer{
+    padding: 40px;
+    margin-bottom: 20px;
+    border: 2px solid #ebf1f0;
+}
+
+.products .product-items-container .item-layer img{
+    width: 150px;
+    height: 150px;
+}
+
+.products .product-items-container .item .item-name,
+.products .product-items-container .item .item-price{
+    margin-bottom: 10px;
+}
+
+.products .product-items-container .item .view-product{
+    margin-bottom: 10px;
+    text-decoration: none;
+    color: var(--main-color);
+    border-bottom: 1px solid var(--main-color);
+}
+/* product section end */
+
+/* customer review start */
+.customer-reviews{
+    margin-top: 7rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    margin: 0 auto;
+    width: 850px;
+}
+.customer{
+    text-align: center;
+}
+.customer-heading{
+    font-size: 2rem;
+    margin-bottom: 20px;
+    text-align: center;
+    margin-top: 7rem;
+}
+.customer-reviews .customer-description{
+    font-size: 12px;
+    margin-top: 20px;
+    max-width: 200px;
+    text-align: center;
+    margin: 10px;
+    color: #716d6d;
+    
+}
+.customer .customer-img .img{
+    width: 200px;
+    height: 200px;
+    border-radius: 100%;
+    background-size: cover;
+    background-position: center;
+    margin-top: 5rem;
+    margin-bottom: 2rem;
+}
+.customer .img-one{
+    background: url(https://t3.ftcdn.net/jpg/02/81/81/86/360_F_281818663_XXRCNuGktKeZsnknqWkKI0rR4JPWui3H.jpg);
+}
+.customer .img-two{
+    background: url(https://images.pexels.com/photos/1036622/pexels-photo-1036622.jpeg?cs=srgb&dl=pexels-moose-photos-170195-1036622.jpg&fm=jpg);
+
+}
+.customer .img-three{
+    background: url(https://www.shutterstock.com/image-photo/beautiful-young-asian-woman-clean-600nw-2580315793.jpg);
+}
+/* customer review end */
+
+/* footer start */
+footer{
+    background: #1f1e1e;
+    margin-top: 7rem;
+    color: #fff;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    height: 80vh;
+}
+
+footer .container .footer-heading{
+    margin-bottom: 3rem;
+}
+footer .container .footer-primary-heading{
+    font-weight: normal;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+/* footer end */
+
+
+/* media queries */
+
+@media only screen and (max-width:900px){
+    header,.section-one{
+        /* height: 80vh; */
+        text-align: center;
+    }
+    .header-img{
+        width: 250px;
+        height: 250px;
+    }
+    .main-headings{
+        font-size: 3rem;
+        margin-top: 2rem;
+    }
+    .primary-heading{
+        width: 400px;
+    }
+    .customer .customer-img .img{
+        width: 150px;
+        height: 150px;
+    }
+    footer{
+        width: 100vw;
+    }
+} 
